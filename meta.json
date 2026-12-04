@@ -1,0 +1,66 @@
+{
+ "id": "w282",
+ "repo": "shinkokinwakashusho",
+ "repository": "https://github.com/boku-kai/shinkokinwakashusho",
+ "title": "新古今和歌集抄",
+ "writer": "本阿弥光悦",
+ "script": "仮名",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Hon%27ami_K%C5%8Detsu_%E6%9C%AC%E9%98%BF%E5%BC%A5_%E5%85%89%E6%82%A6_-_Selections_from_the_New_Collection_of_Japanese_Poems_from_Ancient_and_Modern_Times_(Shinkokin_wakash_-_2003-94_-_Princeton_University_Art_Museum.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Hon%27ami_K%C5%8Detsu_%E6%9C%AC%E9%98%BF%E5%BC%A5_%E5%85%89%E6%82%A6_-_Selections_from_the_New_Collection_of_Japanese_Poems_from_Ancient_and_Modern_Times_%28Shinkokin_wakash_-_2003-94_-_Princeton_University_Art_Museum.jpg",
+   "width": 2000,
+   "height": 771,
+   "license": "Public domain",
+   "artist": "Honami Kōetsu",
+   "credit": "Princeton Art Museum",
+   "description": "",
+   "date": ""
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w282",
+   "title": "新古今和歌集抄 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Hon'ami_K%C5%8Detsu_%E6%9C%AC%E9%98%BF%E5%BC%A5_%E5%85%89%E6%82%A6_-_Selections_from_the_New_Collection_of_Japanese_Poems_from_Ancient_and_Modern_Times_(Shinkokin_wakash_-_2003-94_-_Princeton_University_Art_Museum.jpg",
+   "credit": "Wikimedia Commons 「Hon'ami Kōetsu 本阿弥 光悦 - Selections from the New Collection of Japanese Poems from Ancient and Modern Times (Shinkokin wakash - 2003-94 - Princeton University Art Museum.jpg」 Honami Kōetsu / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w282/images/001.jpg",
+     "thumb": "books/cm-w282/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2000,
+     "height": 771,
+     "rect": [
+      1051,
+      95,
+      752,
+      640
+     ]
+    },
+    {
+     "file": "books/cm-w282/images/001.jpg",
+     "thumb": "books/cm-w282/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2000,
+     "height": 771,
+     "rect": [
+      175,
+      95,
+      879,
+      640
+     ]
+    }
+   ]
+  }
+ ]
+}
